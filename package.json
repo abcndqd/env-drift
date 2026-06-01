@@ -1,0 +1,34 @@
+{
+  "name": "env-drift",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to detect drift between .env and .env.example files.",
+  "type": "module",
+  "bin": {
+    "env-drift": "./bin/env-drift.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node bin/env-drift.js --env examples/basic/.env.ci --example examples/basic/.env.example --require-values"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "cli",
+    "configuration",
+    "ci"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18"
+  }
+}
